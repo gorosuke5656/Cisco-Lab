@@ -199,6 +199,11 @@ https://www.it-enjoy.com/
 <img width="1386" height="669" alt="image" src="https://github.com/user-attachments/assets/f80f1a5f-93a0-446e-9464-64280d88f0a3" />
 
 #### （参考）OSPFの関連情報<br>
+
+##### 参考サイト<br>
+###### ospfごっこ～ルータなりきり体験<br>
+https://speakerdeck.com/miyukichi_ospf/ospf-gokko<br>
+
 ##### OSPFの概要
 <img width="1387" height="647" alt="image" src="https://github.com/user-attachments/assets/c13e9c09-7b91-41db-b682-104a79f55049" />
 
