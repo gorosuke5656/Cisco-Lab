@@ -44,6 +44,16 @@ https://containerlab.dev/manual/kinds/xrd/<br>
  　　Exited (1) はコンテナが終了していることを示している<br>
 　　 docker ps ではなく docker ps -a を使っているので、停止中のコンテナも表示されている<br>
 
+<img width="1392" height="447" alt="image" src="https://github.com/user-attachments/assets/dca68adc-ae08-4b65-830a-96f3ea5e6d84" />
+
+<img width="1386" height="671" alt="image" src="https://github.com/user-attachments/assets/44958c2b-9312-41d8-8e2c-2ca6459ff74e" />
+
+ <img width="1396" height="392" alt="image" src="https://github.com/user-attachments/assets/c9519ef4-3d1d-437c-b954-d8a3e071d98a" />
+
+<img width="1387" height="664" alt="image" src="https://github.com/user-attachments/assets/f2a43b41-db1d-4da1-bc55-1224cff17b29" />
+
+
+
 ### 4 Cisco IOS XRの基本的な使い方
 
 
