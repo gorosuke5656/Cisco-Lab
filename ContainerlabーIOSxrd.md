@@ -72,13 +72,21 @@ https://containerlab.dev/manual/kinds/xrd/<br>
 
 ### 5 Cisco IOS XRdによるネットワーク構築<br>
 #### (1)　SRV6 L3-VPNの構成と確認<br>
-##### 全体構成<br>
+##### ア）全体構成<br>
 
-##### ア) XRd×3台及びnettshoot×2台の起動<br>
-##### イ）IS-ISによるIPv6 Underlayネットワークスの構築<br>
-##### ウ) BGPによるネットワーク構築<br>
-##### エ) BGPをベースにVPNv4、VRFの追加コンフィグ及び確認<br>
-##### オ）SRv6設定及びデータプレーン確認<br>
+##### イ) XRd×3台及びnettshoot×2台の起動<br>
+
+
+##### ウ）IS-ISによるIPv6 Underlayネットワークスの構築<br>
+
+
+##### エ) BGPによるネットワーク構築<br>
+
+
+##### オ) BGPをベースにVPNv4、VRFの追加コンフィグ及び確認<br>
+
+
+##### カ）SRv6設定及びデータプレーン確認<br>
   
 
 
