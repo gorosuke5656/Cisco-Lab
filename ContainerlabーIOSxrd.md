@@ -2,7 +2,14 @@
 ### LastUpdate:2026/12/27<br>
 
 ### 参考サイト
+#### Containerlab　Cisco IOS XRd<br>
 https://containerlab.dev/manual/kinds/xrd/<br>
+#### SRv6 L3VPNのconfig(IOS-XR)をコマンド/パケットを見ながら理解してみた<br>
+https://qiita.com/gemunopedy/items/04c53dd2b11eca74165a<br>
+#### IOS-XRでuSIDでSRv6-TEしてみた<br>
+https://zenn.dev/nagayon/articles/eef8f02008e346<br>
+
+
 
 ### １ Cisco IOS XRdについて
 #### Cisco IOS XRdについて<br>
