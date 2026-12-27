@@ -33,11 +33,16 @@ https://containerlab.dev/manual/kinds/xrd/<br>
 ##### 参考：起動後のXRdにSSHでアクセスできない事象<br>
 <img width="1395" height="658" alt="image" src="https://github.com/user-attachments/assets/acdc8570-b4fa-4ee8-a74f-c7febff3c16d" />
 
-###### 以下のコマンドにより調査
-
-
-
-
+###### 以下のコマンドにより調査<br>
+　(1) docker exec によるコンテナへのアクセス <br>
+ Error response from daemon: <br>
+ container aee9e3d0c6b919efa1b0743bcc5f0ac806e2a781ee2d0918ebffdc5225a43f22 is not running<br>
+　(2) docker inspectによる起動エラーの確認<br>
+ 　特に重要なのは ExitCode=1<br>
+   XRd内部の初期化処理や起動スクリプトなどでエラーが発生した可能性<br>
+　(3)　docker ps -a によるコンテナ起動状態の確認<br>
+ 　　Exited (1) はコンテナが終了していることを示している<br>
+　　 docker ps ではなく docker ps -a を使っているので、停止中のコンテナも表示されている<br>
 
 ### 4 Cisco IOS XRの基本的な使い方
 
