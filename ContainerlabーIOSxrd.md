@@ -90,6 +90,12 @@ https://zenn.dev/nagayon/articles/eef8f02008e346<br>
 
 
 ##### ウ）IS-ISによるIPv6 Underlayネットワークスの構築<br>
+<img width="1337" height="614" alt="image" src="https://github.com/user-attachments/assets/bda59fc9-9dc4-423e-801e-59fcece1a8c1" />
+
+###### IS-ISの設定(例：R1）　同様にR2,R3にも投入<br>
+<img width="1379" height="572" alt="image" src="https://github.com/user-attachments/assets/80147683-4b7c-4943-acf9-3d5db49225a4" />
+
+
 
 
 ##### エ) BGPによるネットワーク構築<br>
