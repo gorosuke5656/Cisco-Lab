@@ -5,6 +5,9 @@
 https://containerlab.dev/manual/kinds/xrd/<br>
 
 ### １ Cisco IOS XRdについて
+#### Cisco IOS XRdについて<br>
+<img width="1395" height="725" alt="image" src="https://github.com/user-attachments/assets/48e6ab97-6069-4310-9a4f-91abf928df24" />
+
 
 
 
