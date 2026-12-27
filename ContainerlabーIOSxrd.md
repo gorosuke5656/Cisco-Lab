@@ -1,5 +1,5 @@
 # Container-lab-IOS-XR<br>
-### LastUpdate:2026/08/12<br>
+### LastUpdate:2026/12/27<br>
 
 ### 参考サイト
 https://containerlab.dev/manual/kinds/xrd/<br>
