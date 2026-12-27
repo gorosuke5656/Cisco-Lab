@@ -95,7 +95,7 @@ https://zenn.dev/nagayon/articles/eef8f02008e346<br>
 ##### エ) BGPによるネットワーク構築<br>
 
 
-##### オ) BGPをベースにVPNv4、VRFの追加コンフィグ及び確認<br>
+##### オ) BGPVPNv4、VRFの追加及び確認<br>
 
 
 ##### カ）SRv6設定及びデータプレーン確認<br>
