@@ -9,9 +9,22 @@ https://containerlab.dev/manual/kinds/xrd/<br>
 <img width="1395" height="725" alt="image" src="https://github.com/user-attachments/assets/48e6ab97-6069-4310-9a4f-91abf928df24" />
 
 
+### 2 Cisco IOS XRdコンテナのインストール<br>
+#### インストール手順<br>
+<img width="1382" height="294" alt="image" src="https://github.com/user-attachments/assets/92c96a07-c99a-4aeb-8bc7-5a65a0800a26" />
 
+##### (1)　ホスト側(Linux）上でCisco IOS XRd専用のパスを作成し、圧縮ファイルの内容を確認<br>
+<img width="1390" height="683" alt="image" src="https://github.com/user-attachments/assets/ad8c2cde-b555-4040-88bf-596ec09acf97" />
 
-### 2 Cisco IOS XRdコンテナのインストール
+##### (2)　tarコマンドで圧縮ファイルを展開<br>
+##### (3)　展開終了後、docker loadコマンドでコンテナ化<br>
+<img width="1389" height="622" alt="image" src="https://github.com/user-attachments/assets/1d59b419-b243-435e-9121-c993bb30fc93" />
+
+##### (4)   docker imagesコマンドで確認<br>
+<img width="1381" height="387" alt="image" src="https://github.com/user-attachments/assets/6b065fcc-74da-4a7c-9a5e-843994de5f73" />
+
+###### 赤文字が今回展開されたイメージになります！
+
 
 
 
