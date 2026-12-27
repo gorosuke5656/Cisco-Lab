@@ -80,6 +80,9 @@ https://zenn.dev/nagayon/articles/eef8f02008e346<br>
 ### 5 Cisco IOS XRdによるネットワーク構築<br>
 #### (1)　SRV6 L3-VPNの構成と確認<br>
 ##### ア）全体構成<br>
+<img width="1590" height="734" alt="image" src="https://github.com/user-attachments/assets/00ddf5da-75ee-4365-9961-3782f084e58c" />
+〇 【Control Plane（LINK STATE）】IPVer6ネットワークのUndelayネットワークの経路制御としてIS-ISを使用
+〇 【Ｃontrol Plane（VPN)】　　　　BGP４+のVPNを使用
 
 ##### イ) XRd×3台及びnettshoot×2台の起動<br>
 
