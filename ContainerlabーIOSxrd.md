@@ -81,14 +81,12 @@ https://zenn.dev/nagayon/articles/eef8f02008e346<br>
 #### (1)　SRV6 L3-VPNの構成と確認<br>
 ##### ア）全体構成<br>
 <img width="1590" height="734" alt="image" src="https://github.com/user-attachments/assets/00ddf5da-75ee-4365-9961-3782f084e58c" />
-〇 【Control Plane（LINK STATE）】IPVer6ネットワークのUndelayネットワークの経路制御としてIS-ISを使用＜br>
-〇 【Ｃontrol Plane（VPN)】　　　　BGP４+のVPNを使用<br>
 
 ##### ア）全体構成（今回のコントロールプレーンとデータプレーンについて）<br>
 <img width="1277" height="670" alt="image" src="https://github.com/user-attachments/assets/c02d353f-0a62-4ee6-bced-c5216a1f62c9" />
 
-
 ##### イ) XRd×3台及びnettshoot×2台の起動<br>
+###### 以下のymlファイルを使用してコンテナを起動<br>
 
 
 ##### ウ）IS-ISによるIPv6 Underlayネットワークスの構築<br>
