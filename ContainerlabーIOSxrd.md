@@ -55,26 +55,26 @@ https://containerlab.dev/manual/kinds/xrd/<br>
 ###### 起動確認後、docker psコマンドで状態を確認！<br>
 <img width="1390" height="446" alt="image" src="https://github.com/user-attachments/assets/6d285d8b-e2f5-46b8-9aa4-a2e528c0ecf3" />
 
-###### 起動後、SSHでxRdコンテナにアクセス！！
+###### 起動後、SSHでxRdコンテナにアクセス！！<br>
 <img width="1385" height="659" alt="image" src="https://github.com/user-attachments/assets/2a83bb79-95ff-4d8e-b061-ee8a3fb8bcec" />
 
 
 
-### 4 Cisco IOS XRの基本的な使い方
+### 4 Cisco IOS XRの基本的な使い方<br>
 
 
 
 
-### 5 Cisco IOS XRdによるネットワーク構築
-(1)　SRV6 L3-VPNの構成と確認
-　ア）XRd 3台の起動
-　イ）IPv6 Underlay構築
-　ウ）IS-IS構築
-　エ）SRv6 Locator設定
-　オ）SRv6 SID確認
-　カ）BGP構築
-   キ）VRF VPN1構築
-   ク）SRv6データプレーン検証
+### 5 Cisco IOS XRdによるネットワーク構築<br>
+#### (1)　SRV6 L3-VPNの構成と確認<br>
+##### 全体構成<br>
+
+##### ア) XRd×3台及びnettshoot×2台の起動<br>
+##### イ）IS-ISによるIPv6 Underlayネットワークスの構築<br>
+##### ウ) BGPによるネットワーク構築<br>
+##### エ) BGPをベースにVPNv4、VRFの追加コンフィグ及び確認<br>
+##### オ）SRv6設定及びデータプレーン確認<br>
+  
 
 
 
