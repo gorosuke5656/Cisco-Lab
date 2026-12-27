@@ -95,8 +95,17 @@ https://zenn.dev/nagayon/articles/eef8f02008e346<br>
 ###### IS-ISの設定(例：R1）　同様にR2,R3にも投入<br>
 <img width="1379" height="572" alt="image" src="https://github.com/user-attachments/assets/80147683-4b7c-4943-acf9-3d5db49225a4" />
 
+###### おさらい　IS-ISにおけるいNETアドレスについて<br>
+<img width="1398" height="640" alt="image" src="https://github.com/user-attachments/assets/316cbc54-e6c3-4c65-9f3c-c1af0e4f6cfa" />
 
+###### IS-IS設定後の確認<br>
+<img width="1389" height="447" alt="image" src="https://github.com/user-attachments/assets/8ab318da-4d80-4cff-94a9-cb382eeb4b12" />
 
+<img width="1385" height="420" alt="image" src="https://github.com/user-attachments/assets/1db9d91c-a40c-47b1-8e35-db537565db71" />
+
+<img width="1384" height="535" alt="image" src="https://github.com/user-attachments/assets/1c33dd33-b28f-4c74-b0d3-088c2d1a8c1b" />
+
+<img width="1381" height="600" alt="image" src="https://github.com/user-attachments/assets/531ba880-d634-40ff-ad42-c093de6720c7" />
 
 ##### エ) BGPによるネットワーク構築<br>
 
