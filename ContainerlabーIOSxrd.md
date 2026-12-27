@@ -59,6 +59,11 @@ https://containerlab.dev/manual/kinds/xrd/<br>
 <img width="1385" height="659" alt="image" src="https://github.com/user-attachments/assets/2a83bb79-95ff-4d8e-b061-ee8a3fb8bcec" />
 
 
+###### IOS-XRdコンテナ停止時における注意<br>
+<img width="1587" height="611" alt="image" src="https://github.com/user-attachments/assets/bd0001ab-9ac8-41a8-8487-1b4111b84868" />
+
+
+
 
 ### 4 Cisco IOS XRの基本的な使い方<br>
 
