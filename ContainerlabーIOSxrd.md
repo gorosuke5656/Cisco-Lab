@@ -23,12 +23,19 @@ https://containerlab.dev/manual/kinds/xrd/<br>
 ##### (4)   docker imagesコマンドで確認<br>
 <img width="1381" height="387" alt="image" src="https://github.com/user-attachments/assets/6b065fcc-74da-4a7c-9a5e-843994de5f73" />
 
-###### 赤文字が今回展開されたイメージになります！
+###### 赤文字が今回展開されたイメージになります！<br>
+
+### 3 Cisco IOS XRdコンテナイメージ起動及び確認<br>
+
+###### XRd１台をとりあえず展開する<br>
+<img width="1388" height="606" alt="image" src="https://github.com/user-attachments/assets/dad18265-66b6-44e7-8149-36c500c1561b" />
+
+##### 参考：起動後のXRdにSSHでアクセスできない事象<br>
+<img width="1395" height="658" alt="image" src="https://github.com/user-attachments/assets/acdc8570-b4fa-4ee8-a74f-c7febff3c16d" />
+
+###### 以下のコマンドにより調査
 
 
-
-
-### 3 Cisco IOS XRdコンテナイメージ起動及び確認
 
 
 
