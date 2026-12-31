@@ -81,7 +81,7 @@ https://zenn.dev/nagayon/articles/eef8f02008e346<br>
 ##### ア)　物理構成図<br> 
 <img width="1188" height="580" alt="image" src="https://github.com/user-attachments/assets/09795233-228a-4c67-bf03-db4394833cc3" />
 
-##### ア)　物理構成図<br> 
+##### ア)　論理構成図<br> 
 <img width="1196" height="591" alt="image" src="https://github.com/user-attachments/assets/98af6cdd-b839-44cb-929c-3746f03bafae" />
 
 
