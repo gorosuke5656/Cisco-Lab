@@ -8,7 +8,10 @@ https://containerlab.dev/manual/kinds/xrd/<br>
 https://qiita.com/gemunopedy/items/04c53dd2b11eca74165a<br>
 #### IOS-XRでuSIDでSRv6-TEしてみた<br>
 https://zenn.dev/nagayon/articles/eef8f02008e346<br>
-
+#### よくわかるセグメントルーティング入門<br>
+https://community.cisco.com/t5/%E3%83%93%E3%83%87%E3%82%AA-%E3%82%B5%E3%82%AF%E3%82%BB%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%BC-%E3%83%93%E3%83%87%E3%82%AA/%E3%82%88%E3%81%8F%E3%82%8F%E3%81%8B%E3%82%8B%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%85%A5%E9%96%80-%E5%9F%BA%E7%A4%8E%E3%81%8B%E3%82%89%E3%81%9D%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF%E3%81%BE%E3%81%A7/ba-p/5367822
+#### Interop Tokyo 2025 ShowNet Team Memberで学んだSRv6を基礎から丁寧に<br>
+https://speakerdeck.com/miyukichi_ospf/interop-tokyo-2025-shownet-team-memberdexue-ndasrv6woji-chu-karading-zhu-ni
 
 
 ### １ Cisco IOS XRdについて
