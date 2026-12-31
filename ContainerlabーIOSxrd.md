@@ -69,18 +69,22 @@ https://zenn.dev/nagayon/articles/eef8f02008e346<br>
 ###### IOS-XRdコンテナ停止時における注意<br>
 <img width="1587" height="611" alt="image" src="https://github.com/user-attachments/assets/bd0001ab-9ac8-41a8-8487-1b4111b84868" />
 
-
-
-
 ### 4 Cisco IOS XRの基本的な使い方<br>
 
-
+#### 参考サイト<br>
+　IOS XR CLI 入門<br>
+　https://qiita.com/takamasa272/items/bf49253f2b3b96d9fc7f<br>
 
 
 ### 5 Cisco IOS XRdによるネットワーク構築<br>
 #### (1)　SRV6 L3-VPNの構成と確認<br>
-##### ア）全体構成<br>
-<img width="1590" height="734" alt="image" src="https://github.com/user-attachments/assets/00ddf5da-75ee-4365-9961-3782f084e58c" />
+
+##### ア）全体構成(物理構成）<br>
+<img width="1199" height="581" alt="image" src="https://github.com/user-attachments/assets/0ef3d021-01b1-4a9c-9a34-67c8a12459cd" />
+##### ア）全体構成(論理構成）<br>
+<img width="1196" height="591" alt="image" src="https://github.com/user-attachments/assets/98af6cdd-b839-44cb-929c-3746f03bafae" />
+
+
 
 ##### ア）全体構成（今回のコントロールプレーンとデータプレーンについて）<br>
 <img width="1277" height="670" alt="image" src="https://github.com/user-attachments/assets/c02d353f-0a62-4ee6-bced-c5216a1f62c9" />
