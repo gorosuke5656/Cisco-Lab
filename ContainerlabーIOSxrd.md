@@ -78,12 +78,11 @@ https://zenn.dev/nagayon/articles/eef8f02008e346<br>
 
 ### 5 Cisco IOS XRdによるネットワーク構築<br>
 #### (1)　SRV6 L3-VPNの構成と確認<br>
+##### ア)　物理構成図<br> 
+<img width="1188" height="580" alt="image" src="https://github.com/user-attachments/assets/09795233-228a-4c67-bf03-db4394833cc3" />
 
-##### ア）全体構成(物理構成）<br>
-<img width="1199" height="581" alt="image" src="https://github.com/user-attachments/assets/0ef3d021-01b1-4a9c-9a34-67c8a12459cd" />
-##### ア）全体構成(論理構成）<br>
+##### ア)　物理構成図<br> 
 <img width="1196" height="591" alt="image" src="https://github.com/user-attachments/assets/98af6cdd-b839-44cb-929c-3746f03bafae" />
-
 
 
 ##### ア）全体構成（今回のコントロールプレーンとデータプレーンについて）<br>
